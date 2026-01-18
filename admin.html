@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+<header><button onclick="goHome()">⬅ Back</button></header>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<form id="loginBox">
+<h3>Admin Login</h3>
+<input type="password" id="adminPass" placeholder="Password">
+<button type="button" onclick="login()">Login</button>
+</form>
+
+<div id="adminArea" style="display:none">
+    <div class="password-card">
+
+  <h3 class="password-title">🔐 CHANGE ADMIN PASSWORD</h3>
+
+  <div class="input-group">
+    <input type="password" id="oldPass" placeholder="Old Password">
+  </div>
+
+  <div class="input-group">
+    <input type="password" id="newPass" placeholder="New Password">
+  </div>
+
+  <button class="update-btn" onclick="updatePassword()">
+    UPDATE PASSWORD
+  </button>
+
+</div>
+
+
+<form>
+
+<input id="nameInput" placeholder="Player Name">
+<input id="roleInput" placeholder="Role">
+<input id="memberTypeInput" placeholder="Member Type">
+
+<div class="radio-group">
+<label><input type="radio" name="status" value="active" checked> Active</label>
+<label><input type="radio" name="status" value="inactive"> Inactive</label>
+</div>
+
+<input id="joinedInput" placeholder="Joined Year">
+<input type="text" id="photoInput" placeholder="Paste Image Link">
+
+<button type="button" onclick="savePlayer()">Save Player</button>
+
+</form>
+
+<h3 style="text-align:center">Manage Players</h3>
+
+<div id="adminList"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
